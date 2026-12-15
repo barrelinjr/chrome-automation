@@ -21,6 +21,20 @@ node cli.mjs play "Bohemian Rhapsody Queen"
 
 > O `launch` usa um perfil temporário separado (`%TEMP%\dsh-chrome-profile`), então não mexe no seu Chrome normal nem nos seus logins. Para usar seu perfil real, passe `--profile "C:\caminho\do\perfil"`.
 
+## Painel no Windows (`.bat`)
+
+Para não digitar comandos, use o painel:
+
+```powershell
+.\"Abrir Painel.bat"
+```
+
+Ou dê **duplo clique** em `Abrir Painel.bat` no Explorer. Ele abre um menu no console com as mesmas funções da CLI (abrir Chrome, pesquisar/tocar no YouTube, navegar, clicar, digitar, ler texto, tirar print, executar JavaScript e gerenciar abas).
+
+- Usa o **PowerShell 5.1** nativo do Windows + Node.js; não precisa instalar `pwsh`.
+- Para um atalho na Área de Trabalho, copie a pasta `chrome-automation` e crie um `.bat` que chame `%~dp0chrome-automation\painel.ps1`.
+- Teste rápido do painel sem abrir o menu: `powershell -ExecutionPolicy Bypass -File painel.ps1 -SelfTest`
+
 ## Comandos
 
 | Comando | O que faz |
