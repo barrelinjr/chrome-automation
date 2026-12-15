@@ -1,0 +1,17 @@
+{
+  "name": "chrome-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automacao de navegador Chrome via CDP, sem dependencias externas.",
+  "type": "module",
+  "bin": {
+    "chrome-bot": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test/selftest.mjs",
+    "selftest": "node test/selftest.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
